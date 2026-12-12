@@ -20,7 +20,7 @@ RUN \
     echo "Types: deb" >> /etc/apt/sources.list.d/cross-compile.sources && \
     echo "Architectures: arm64 armhf" >> /etc/apt/sources.list.d/cross-compile.sources && \
     echo "URIs: http://ports.ubuntu.com/" >> /etc/apt/sources.list.d/cross-compile.sources && \
-    echo "Suites: ${CODENAME} ${CODENAME}-updates ${CODENAME}-backports" >> /etc/apt/sources.list.d/cross-compile.sources && \
+    echo "Suites: ${CODENAME} ${CODENAME}-updates ${CODENAME}-security ${CODENAME}-backports" >> /etc/apt/sources.list.d/cross-compile.sources && \
     echo "Components: main universe restricted multiverse" >> /etc/apt/sources.list.d/cross-compile.sources && \
     echo "Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg" >> /etc/apt/sources.list.d/cross-compile.sources && \
     dpkg --add-architecture armhf && \
