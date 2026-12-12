@@ -23,6 +23,7 @@ RUN \
     echo "deb [arch=armhf,arm64] http://ports.ubuntu.com/ ${CODENAME}-updates universe" >> /etc/apt/sources.list.d/cross-compile-sources.list && \
     echo "deb [arch=armhf,arm64] http://ports.ubuntu.com/ ${CODENAME} multiverse" >> /etc/apt/sources.list.d/cross-compile-sources.list && \
     echo "deb [arch=armhf,arm64] http://ports.ubuntu.com/ ${CODENAME}-updates multiverse" >> /etc/apt/sources.list.d/cross-compile-sources.list && \
+    echo "deb [arch=armhf,arm64] http://ports.ubuntu.com/ ${CODENAME}-security main restricted universe multiverse" >> /etc/apt/sources.list.d/cross-compile-sources.list && \
     echo "deb [arch=armhf,arm64] http://ports.ubuntu.com/ ${CODENAME}-backports main restricted universe multiverse" >> /etc/apt/sources.list.d/cross-compile-sources.list && \
     dpkg --add-architecture armhf && \
     dpkg --add-architecture arm64 && \
