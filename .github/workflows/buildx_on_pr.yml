@@ -30,6 +30,7 @@ jobs:
           alpine3.22: '{.github,alpine3.22}/**'
           alpine3.23: '{.github,alpine3.23}/**'
           alpine3.24: '{.github,alpine3.24}/**'
+          alpine3.25: '{.github,alpine3.25}/**'
     - uses: dorny/paths-filter@v4
       id: ubuntu
       with:
